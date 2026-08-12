@@ -15,44 +15,40 @@ An end-to-end Machine Learning pipeline built in Python using Scapy, Pandas, and
 ├── traffic_classifier.pkl  # Trained Random Forest model binary
 ├── requirements.txt        # Python dependency declarations
 └── .gitignore              # Ignores virtualenvs, raw CSV exports, and test scripts
-
-Engineering Highlights:
-
+```
+## Engineering Highlights: 
 Non-Blocking Batch Sampling: Implements 5-second windowed sampling (sniff(timeout=5)) to bypass the Python Global Interpreter Lock (GIL) and prevent thread deadlocks on Npcap/Windows network adapters.
 
 Dual IPv4 & IPv6 Support: Dynamically parses modern IPv6 traffic (such as YouTube over HTTPS/QUIC) alongside standard IPv4 packets without dropping non-standard Ethernet frames.
 
 DASH Burst Feature Engineering: Computes inter-packet arrival times and packet volume density to distinguish dynamic video buffering bursts from standard HTTP web browsing.
 
-Prerequisites:
+## Prerequisites
 Python 3.8+
 
-Npcap Driver (Windows): Download and install Npcap.
+# Npcap Driver (Windows): Download and install Npcap.
 
-*Crucial: Ensure you check the box "Install Npcap in WinPcap API-compatible Mode" during installation.
+# Crucial: Ensure you check the box "Install Npcap in WinPcap API-compatible Mode" during installation.
 
-Installation:
-
+## Installation
 1) Clone the repository:
-
-Bash
 git clone [https://github.com/Amoghpin06/network-traffic-classifier.git](https://github.com/Amoghpin06/network-traffic-classifier.git)
 cd network-traffic-classifier
 
 2) Install dependencies:
-pip install -r requirements.txt
+   pip install -r requirements.txt
 
-How to Run
-
+## How to Run
 1. Real-Time Traffic Classification
 Open an Administrator Command Prompt (or elevated terminal) and run:
 python -u live.py
 
 2. Retrain the Model
 To re-train the Random Forest classifier on fresh packet datasets:
+
 python train.py
 
-ML Pipeline Architecture:
+## ML Pipeline Architecture:
 [ Raw Network Packets ] 
          │
          ▼
