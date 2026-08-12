@@ -1,0 +1,18 @@
+# Virtual Environments
+.venv/
+venv/
+ENV/
+
+# Large datasets & raw CSV exports
+*.csv
+
+# Temporary test script
+test.py
+
+# Python Cache & IDE Settings
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+.vscode/
+.idea/
