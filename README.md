@@ -26,9 +26,9 @@ DASH Burst Feature Engineering: Computes inter-packet arrival times and packet v
 ## Prerequisites
 Python 3.8+
 
-# Npcap Driver (Windows): Download and install Npcap.
+## Npcap Driver (Windows): Download and install Npcap.
 
-# Crucial: Ensure you check the box "Install Npcap in WinPcap API-compatible Mode" during installation.
+## Crucial: Ensure you check the box "Install Npcap in WinPcap API-compatible Mode" during installation.
 
 ## Installation
 1) Clone the repository:
